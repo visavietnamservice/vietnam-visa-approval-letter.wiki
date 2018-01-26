@@ -1,4 +1,4 @@
-After identifying what a visa upon arrival is, this post will discuss the visa on arrival Vietnam approval letter(QUORA). At this time, there are three methods of getting a Vietnam visa: availing of a visa to Vietnam through the traditional method of going to the embassy, processing of an electronic visa named as Vietnam e visa, and, in case you're far away from the Vietnam Embassy or Consulate or do not want to get an electronic visa, applying online for the Vietnam visa letter on arrival and having your visa to Vietnam stamped at the international airfields in Vietnam.
+After identifying what a visa upon arrival is, this post will discuss the [visa on arrival Vietnam approval letter](https://vietnamvisainfo.quora.com/Vietnam-visa-letter-of-approval-guideline-for-travelers-over-the-globe)r. At this time, there are three methods of getting a Vietnam visa: availing of a visa to Vietnam through the traditional method of going to the embassy, processing of an electronic visa named as Vietnam e visa, and, in case you're far away from the Vietnam Embassy or Consulate or do not want to get an electronic visa, applying online for the Vietnam visa letter on arrival and having your visa to Vietnam stamped at the international airfields in Vietnam.
 
 ![](https://howtonight.com/wp-content/uploads/2016/04/How-to-get-a-passport.jpg)
 Visa on arrival requirements
@@ -31,7 +31,7 @@ In the event that you're one of those people that want to know all of the detail
 •	When you get to any of the four international airports of Vietnam (because visa on arrival is just applied to travelers traveling by jet and also landing in either Hanoi, Cam Ranh, Da Nang, or Ho Chi Minh air-port), you will need to fill in a form, provide your Vietnam VOA letter, the required documents, along with pay the stamping fee.
 Common errors in obtaining visa on arrival Vietnam approval letter
 
-•	Ensure to remember the dates. Most people trying to avail visa on arrival cannot get the Vietnam visa on arrival letter of approval(MEDIUM) because they could not submit the requirements on time.
+•	Ensure to remember the dates. Most people trying to avail visa on arrival cannot get the [Vietnam visa on arrival letter of approval](https://medium.com/@visaforvietnam/vietnam-visa-approval-letter-info-for-oversea-travelers-1d7ea4033164) because they could not submit the requirements on time.
 
 •	When filling in the application form for your VOA for Vietnam pre approval letter, you have to ensure that 
 the spelling and the instructions are precise and satisfied. When the email came from a tourist company or the Vietnamese Immigration Department, be certain to always double-check all the information provided.
